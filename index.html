@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Surprise For Rima 💙</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <main class="container">
+
+        <div class="moon">☾</div>
+
+        <!-- FIRST PAGE -->
+        <div class="intro" id="intro">
+
+            <div class="small-heart">✧</div>
+
+            <p class="eyebrow">
+                A LITTLE SOMETHING FOR YOU
+            </p>
+
+            <h1 class="hero-title">
+                Hey, it's
+                <span class="rima-name">RIMA</span>
+                <span class="hero-heart">♡</span>
+            </h1>
+
+            <p class="subtitle">
+                A little corner of the universe,
+                made just for you.
+            </p>
+
+            <button id="openBtn">
+                Open your surprise <span>♡</span>
+            </button>
+
+        </div>
+
+
+        <!-- LETTER PAGE -->
+        <section class="letter hidden" id="letter">
+
+            <div class="sparkle">✧</div>
+
+            <p class="eyebrow">
+                A LETTER FROM MY HEART
+            </p>
+
+            <h2>
+                To my favorite girl, Rima <span>♡</span>
+            </h2>
+
+            <div class="message">
+
+                <p>
+                    I don't think you realize how much happiness
+                    you bring into my life just by being you.
+                </p>
+
+                <p>
+                    You're my favorite kind of chaos, my partner
+                    in random conversations, and one of the few
+                    people I can be completely myself around.
+                </p>
+
+                <p class="highlight">
+                    Keep smiling, keep laughing, and always stay
+                    happy. Happiness looks beautiful on you,
+                    and laughter suits you more than anything. ♡
+                </p>
+
+                <p>
+                    And Rima, don't let anything ruin your mood.
+                    As long as you have your sister, you've got
+                    nothing to worry about.
+                </p>
+
+                <p class="highlight">
+                    They create the chaos, I fix it.
+                    That's how we work. 😂🫶🏻
+                </p>
+
+            </div>
+
+            <div class="divider">
+                ✧ ─── ♡ ─── ✧
+            </div>
+
+            <p class="signature">
+                Love you, always.
+            </p>
+
+            <div class="final-heart">♡</div>
+
+        </section>
+
+
+        <footer>
+            MADE WITH LOVE <span>✦</span> JUST FOR YOU
+        </footer>
+
+    </main>
+
+
+    <script>
+
+        const openBtn = document.getElementById("openBtn");
+        const intro = document.getElementById("intro");
+        const letter = document.getElementById("letter");
+
+        openBtn.addEventListener("click", () => {
+
+            intro.classList.add("hide-intro");
+
+            setTimeout(() => {
+                intro.style.display = "none";
+                letter.classList.remove("hidden");
+                letter.classList.add("show");
+            }, 650);
+
+        });
+
+
+        // FLOATING STARS
+
+        const stars = document.getElementById("stars");
+
+        for (let i = 0; i < 75; i++) {
+
+            const star = document.createElement("span");
+
+            star.className = "star";
+            star.textContent = "✦";
+
+            star.style.left = Math.random() * 100 + "%";
+            star.style.top = Math.random() * 100 + "%";
+
+            star.style.animationDelay =
+                Math.random() * 4 + "s";
+
+            star.style.fontSize =
+                (Math.random() * 9 + 5) + "px";
+
+            stars.appendChild(star);
+        }
+
+    </script>
+
+</body>
+</html>
